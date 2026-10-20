@@ -14,9 +14,9 @@
 - [Player-owned holograms](https://github.com/ClassicBiz/AdvancedInteractions/wiki/3.Guides#player-owned-holograms)
 
 **Reference**
-- [Placeholders](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#placeholders)
-- [Actions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#actions)
-- [Conditions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#conditions)
-- [Commands](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#commands-1)
-- [Config](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#config)
-- [Text formatting](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#text-formatting)
+- [Placeholders](https://github.com/ClassicBiz/AdvancedInteractions/wiki/4.References#placeholders)
+- [Actions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/4.References#actions)
+- [Conditions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/4.References#conditions)
+- [Commands](https://github.com/ClassicBiz/AdvancedInteractions/wiki/4.References#commands-1)
+- [Config](https://github.com/ClassicBiz/AdvancedInteractions/wiki/4.References#config)
+- [Text formatting](https://github.com/ClassicBiz/AdvancedInteractions/wiki/4.References#text-formatting)
