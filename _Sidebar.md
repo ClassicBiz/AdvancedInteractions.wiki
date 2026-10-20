@@ -2,7 +2,7 @@
 
 **Getting started**
 - [Installation](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Installation)
-- [Your First Hologram](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Your-First-Hologram)
+- [Your First Hologram](https://github.com/ClassicBiz/AdvancedInteractions/wiki/2.Your-First-Hologram)
 
 **Guides**
 - [Pages and menus](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#pages-and-menus)
