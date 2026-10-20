@@ -11,7 +11,7 @@
 - [Linking blocks](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#linking-blocks)
 - [Who sees what](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#who-sees-what)
 - [Proximity triggers](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#proximity-triggers)
-- [Player-owned holograms](LINK: Guide-Player-Owned-Holograms)
+- [Player-owned holograms](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#player-owned-holograms)
 
 **Reference**
 - [Placeholders](LINK: Reference-Placeholders)
