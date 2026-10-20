@@ -14,7 +14,7 @@
 - [Player-owned holograms](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#player-owned-holograms)
 
 **Reference**
-- [Placeholders](LINK: Reference-Placeholders)
+- [Placeholders](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#placeholders)
 - [Actions](LINK: Reference-Actions)
 - [Conditions](LINK: Reference-Conditions)
 - [Commands](LINK: Reference-Commands)
