@@ -16,7 +16,7 @@
 **Reference**
 - [Placeholders](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#placeholders)
 - [Actions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#actions)
-- [Conditions](LINK: Reference-Conditions)
+- [Conditions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#conditions)
 - [Commands](LINK: Reference-Commands)
 - [Config](LINK: Reference-Config)
 - [Text formatting](LINK: Reference-Text-Formatting)
