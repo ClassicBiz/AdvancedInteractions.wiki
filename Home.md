@@ -7,7 +7,7 @@ Holograms you can place anywhere in your world: panels with text, buttons, shape
 ## Start here
 
 1. **[Installation](https://www.curseforge.com/minecraft/mc-mods/advanced-interactions/files/all?page=1&pageSize=20&showAlphaFiles=hide)**: which file to download and where it goes
-2. **[Your First Hologram](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Your-First-Hologram)**: make one in about five minutes
+2. **[Your First Hologram](https://github.com/ClassicBiz/AdvancedInteractions/wiki/2.Your-First-Hologram)**: make one in about five minutes
 
 ## What you can make
 
