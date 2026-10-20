@@ -18,5 +18,5 @@
 - [Actions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#actions)
 - [Conditions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#conditions)
 - [Commands](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#commands-1)
-- [Config](LINK: Reference-Config)
+- [Config](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#config)
 - [Text formatting](LINK: Reference-Text-Formatting)
