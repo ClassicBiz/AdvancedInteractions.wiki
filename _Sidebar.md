@@ -5,7 +5,7 @@
 - [Your First Hologram](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Your-First-Hologram)
 
 **Guides**
-- [Pages and menus](LINK: Guide-Pages-and-Menus)
+- [Pages and menus](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#pages-and-menus)
 - [Shops](LINK: Guide-Shops)
 - [Follow a player](LINK: Guide-Follow-a-Player)
 - [Linking blocks](LINK: Guide-Linking-Blocks)
