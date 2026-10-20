@@ -7,7 +7,7 @@
 **Guides**
 - [Pages and menus](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#pages-and-menus)
 - [Shops](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#shops)
-- [Follow a player](LINK: Guide-Follow-a-Player)
+- [Follow a player](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#holograms-that-follow-a-player)
 - [Linking blocks](LINK: Guide-Linking-Blocks)
 - [Who sees what](LINK: Guide-Who-Sees-What)
 - [Proximity triggers](LINK: Guide-Proximity-Triggers)
