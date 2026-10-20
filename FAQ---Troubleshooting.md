@@ -65,4 +65,4 @@ That needs op level 4 or the `advancedinteractions.action.console` permission. U
 
 ## Still stuck?
 
-Ask in (LINK: Discord or GitHub Issues). Include your Minecraft version, loader and the mod's version, and your `logs/latest.log` if something crashed.
+Ask in [Github Issues](https://github.com/ClassicBiz/AdvancedInteractions/issues). Include your Minecraft version, loader and the mod's version, and your `logs/latest.log` if something crashed.
