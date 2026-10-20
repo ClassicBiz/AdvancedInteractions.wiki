@@ -7,11 +7,11 @@
 **Guides**
 - [Pages and menus](https://github.com/ClassicBiz/AdvancedInteractions/wiki/3.Guides#pages-and-menus)
 - [Shops](https://github.com/ClassicBiz/AdvancedInteractions/wiki/3.Guides#shops)
-- [Follow a player](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#holograms-that-follow-a-player)
-- [Linking blocks](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#linking-blocks)
-- [Who sees what](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#who-sees-what)
-- [Proximity triggers](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#proximity-triggers)
-- [Player-owned holograms](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#player-owned-holograms)
+- [Follow a player](https://github.com/ClassicBiz/AdvancedInteractions/wiki/3.Guides#holograms-that-follow-a-player)
+- [Linking blocks](https://github.com/ClassicBiz/AdvancedInteractions/wiki/3.Guides#linking-blocks)
+- [Who sees what](https://github.com/ClassicBiz/AdvancedInteractions/wiki/3.Guides#who-sees-what)
+- [Proximity triggers](https://github.com/ClassicBiz/AdvancedInteractions/wiki/3.Guides#proximity-triggers)
+- [Player-owned holograms](https://github.com/ClassicBiz/AdvancedInteractions/wiki/3.Guides#player-owned-holograms)
 
 **Reference**
 - [Placeholders](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#placeholders)
