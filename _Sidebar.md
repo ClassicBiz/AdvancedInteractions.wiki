@@ -19,4 +19,4 @@
 - [Conditions](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#conditions)
 - [Commands](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#commands-1)
 - [Config](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#config)
-- [Text formatting](LINK: Reference-Text-Formatting)
+- [Text formatting](https://github.com/ClassicBiz/AdvancedInteractions/wiki/References#text-formatting)
