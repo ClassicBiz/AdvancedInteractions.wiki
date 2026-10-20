@@ -1,4 +1,4 @@
-**[Home](LINK: Home)**
+**[Home](https://github.com/ClassicBiz/AdvancedInteractions/wiki)**
 
 **Getting started**
 - [Installation](LINK: Installation)
