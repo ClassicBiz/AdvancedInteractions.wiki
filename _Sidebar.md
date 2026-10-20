@@ -6,7 +6,7 @@
 
 **Guides**
 - [Pages and menus](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#pages-and-menus)
-- [Shops](LINK: Guide-Shops)
+- [Shops](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#shops)
 - [Follow a player](LINK: Guide-Follow-a-Player)
 - [Linking blocks](LINK: Guide-Linking-Blocks)
 - [Who sees what](LINK: Guide-Who-Sees-What)
