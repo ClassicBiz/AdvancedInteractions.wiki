@@ -3,7 +3,6 @@
 **Getting started**
 - [Installation](LINK: Installation)
 - [Your First Hologram](LINK: Your-First-Hologram)
-- [Demo Tour](LINK: Demo-Tour)
 
 **Guides**
 - [Pages and menus](LINK: Guide-Pages-and-Menus)
