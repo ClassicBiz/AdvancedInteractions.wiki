@@ -9,7 +9,7 @@
 - [Shops](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#shops)
 - [Follow a player](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#holograms-that-follow-a-player)
 - [Linking blocks](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#linking-blocks)
-- [Who sees what](LINK: Guide-Who-Sees-What)
+- [Who sees what](https://github.com/ClassicBiz/AdvancedInteractions/wiki/Guides#who-sees-what)
 - [Proximity triggers](LINK: Guide-Proximity-Triggers)
 - [Player-owned holograms](LINK: Guide-Player-Owned-Holograms)
 
